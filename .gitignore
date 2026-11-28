@@ -1,0 +1,50 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+dist/
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# Environment variables & secrets
+.env
+.env.*
+!.env.example
+
+# Generated datasets & vector indices (rebuilt automatically on startup / simulator)
+*.csv
+*.parquet
+*.index
+fraud_families_meta.json
+
+# Model checkpoints & exported binaries (exceed GitHub 100 MB limit; retrain via engine/model/train.py)
+*.pt
+*.pth
+*.onnx
+*.trt
+*.engine
+*.zip
+engine/model/checkpoints/
+engine/rl/tb_logs/
+
+# Logs & OS artifacts
+*.log
+logs/
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# IDEs
+.vscode/
+.idea/
+*.swp
